@@ -1,0 +1,20 @@
+{
+  "name": "pyramid",
+  "package": "pyramid",
+  "version": "1.0.0",
+  "title": "مكتبة pyramid — إطار ويب بيراميد للغة APL",
+  "description": "إطار ويب بيراميد. كلمات عربية للغة APL تلف حزمة pyramid.",
+  "entry": "pyramid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyramid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyramid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyramid"
+}
