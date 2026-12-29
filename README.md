@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pyramid للغة APL
 
 إطار ويب بيراميد. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyramid`.
